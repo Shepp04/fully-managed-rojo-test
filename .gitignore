@@ -1,0 +1,6 @@
+# Project place file
+/fully-managed.rbxlx
+
+# Roblox Studio lock files
+/*.rbxlx.lock
+/*.rbxl.lock
